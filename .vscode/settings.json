@@ -1,12 +1,10 @@
 {
     "cmake.sourceDirectory": "${workspaceFolder}/breeze-modules",
-    "nixEnvSelector.nixFile": "${workspaceFolder}/flake.nix",
-    "nixEnvSelector.useFlakes": true,
-    "nixEnvSelector.flakeShell": "default",
-    "terminal.integrated.defaultProfile.linux": "Zephyr IDE Terminal",
     "clangd.arguments": [
         "--background-index",
         "--completion-style=detailed",
+		"--compile-commands-dir=${workspaceFolder}/build"
     ],
-    "cmake.configureOnOpen": false
+    "cmake.configureOnOpen": false,
+    "nixEnvSelector.suggestion": false
 }
