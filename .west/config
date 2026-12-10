@@ -1,6 +1,6 @@
 [manifest]
 path = .
-file = west.yml
+file = west-lock.yml
 
 [zephyr]
 base = breeze-sdk/zephyr
