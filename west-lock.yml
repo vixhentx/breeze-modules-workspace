@@ -25,6 +25,7 @@ manifest:
   - name: zephyr
     url: https://github.com/zephyrproject-rtos/zephyr
     revision: 41d10b59730406bbab4ca9f1fbbe9e96aafb4966
+    path: breeze-sdk/zephyr
     west-commands: scripts/west-commands.yml
   - name: etl
     url: https://github.com/ETLCPP/etl.git

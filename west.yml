@@ -33,7 +33,7 @@ manifest:
     - name: zephyr
       remote: upstream
       revision: v4.5.0
-      path: zephyr
+      path: breeze-sdk/zephyr
       import:
         # By using name-allowlist we can clone only the modules that are
         # strictly needed by the application.
