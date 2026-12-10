@@ -26,6 +26,10 @@ manifest:
     - name: rp-proto
       path: rp-proto
       revision: main
+    - name: nanopb
+      path: nanopb
+      url: https://github.com/nanopb/nanopb
+      revision: 0.4.93
     - name: zephyr
       remote: upstream
       revision: v4.5.0

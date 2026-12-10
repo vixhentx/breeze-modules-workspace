@@ -19,6 +19,9 @@ manifest:
   - name: rp-proto
     url: https://github.com/RobotPilots-SZU/rp-proto
     revision: 0391c7c9aa3ec5f327d82a526e4997382f8af3d7
+  - name: nanopb
+    url: https://github.com/nanopb/nanopb
+    revision: 93550bb52a6216a7396d0a168a42b3a88223d811
   - name: zephyr
     url: https://github.com/zephyrproject-rtos/zephyr
     revision: 41d10b59730406bbab4ca9f1fbbe9e96aafb4966
