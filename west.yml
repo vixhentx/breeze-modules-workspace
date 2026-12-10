@@ -12,11 +12,11 @@ manifest:
   projects:
     - name: breeze
       path: breeze
-      revision: main
+      revision: refactor/motor
       import: submanifests
     - name: breeze-modules
       path: breeze-modules
-      revision: main
+      revision: feat/motor
     - name: algo
       path: algo
       revision: main

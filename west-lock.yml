@@ -6,10 +6,10 @@ manifest:
   projects:
   - name: breeze
     url: https://github.com/RobotPilots-SZU/breeze
-    revision: 9838bb5d86072c1c33b0d49b63a103585ab02c1f
+    revision: 630417270eb11d3d2dfa89b9b5866ba11b18cf32
   - name: breeze-modules
     url: https://github.com/RobotPilots-SZU/breeze-modules
-    revision: 517857fcf4eb897923124022c05e468615fd5b37
+    revision: f3b1fa66406bf95224de83755f2e2608708f4980
   - name: algo
     url: https://github.com/RobotPilots-SZU/algo
     revision: 2015dec93dc18910512f3460a9f2824034a656c7
